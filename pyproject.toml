@@ -9,4 +9,5 @@ dependencies = [
     "groq>=1.0.0",
     "tavily-python>=0.7.22",
     "uvicorn>=0.41.0",
+    "yfinance>=1.2.0",
 ]
